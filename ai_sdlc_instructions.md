@@ -87,7 +87,7 @@ Once finalized, commit `intent.md` to the repository.
 Run the following prompt to generate the technical specification:
 
 ```text
-Read docs/work-items/${JIRA_TICKET_ID}/intent.md and inspect the relevant files in the codebase. Then write docs/work-items/${JIRA_TICKET_ID}/spec.md containing:
+Read docs/work-items/${JIRA_TICKET_ID}/intent.md and inspect the relevant files in the codebase. Then write docs/spec.md containing:
 1. Functional Requirements (numbered, clear, and unambiguous)
 2. Technical Implementation Details (affected files, components, state/API changes, and existing patterns to follow)
 3. Edge Cases & Error Handling
@@ -118,7 +118,7 @@ Start a new session or clear the current context (`/clear`), as `intent.md` and 
 Run the following prompt before writing any implementation code:
 
 ```text
-Read docs/work-items/\${JIRA_TICKET_ID}/intent.md and docs/work-items/\${JIRA_TICKET_ID}/spec.md and write a plan.md file in the same directory with the following sections:
+Read docs/work-items/\${JIRA_TICKET_ID}/intent.md and docs/spec.md and write a plan.md file in the same directory with the following sections:
 - Files to change
 - Order of work
 - Risks and unit tests
