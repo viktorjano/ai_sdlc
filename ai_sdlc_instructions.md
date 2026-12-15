@@ -138,9 +138,9 @@ Don't write code yet.
 
 ## Review Phase
 
-### 1. Repo should have included a REVIEW.md file as part of the repo at this stage (recommended inside the docs folder)
+### 1. The repo should have included a REVIEW.md file as part of the repo at this stage (recommended inside the docs folder)
 
-Possible content of the code might be:
+Recommended content of the file might be:
 
 ```markdown
 
@@ -177,7 +177,9 @@ Initiate the review stage after all tests pass and the feature branch is ready t
 2. Trigger Review: Run the following prompt:
 Review this branch against develop with docs/REVIEW.md. Report only; skip style.
 
-A **nice-to-have commit stack** before merging to develop would be the following:
+## Conclusion
+
+After running through the stages of the AI SDLC, a **nice-to-have commit stack** before merging to develop would be the following:
 - Deploy: review fixes
 - Test: check command
 - Build: some descriptive message for the feature built or bug fixed
