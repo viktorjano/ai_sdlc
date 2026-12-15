@@ -125,3 +125,48 @@ Read docs/work-items/\${JIRA_TICKET_ID}/intent.md and docs/spec.md and write a p
 
 Don't write code yet.
 ```
+
+## Test Phase
+
+TBD
+
+## Review Phase
+
+### 1. Repo should have included a REVIEW.md file as part of the repo at this stage (recommended inside the docs folder)
+
+Possible content of the code might be:
+
+```markdown
+
+## Review Policy
+
+Every change is reviewed against this policy before it merges. The reviewer reports their findings and doesn't change any code.
+
+## Passes
+
+Make a separate pass over every change for each of these:
+1. **Bugs:**
+	- The code does what it's meant to, including when something goes wrong.
+2. **Security:**
+	- No secrets or personal data are exposed, and nobody can do what they shouldn't.
+3. **Matches spec.md and plan.md:**
+	- The change does what those documents say, with nothing missing and nothing extra.
+
+## Severity
+
+1. **Important:**
+	- An Important finding must be fixed before the change merges.
+	- A finding is Important if the change:
+		- breaks behavior that should work,
+		- leaks data, or
+		- breaks a rule in AGENTS.md.
+2. **Nits:**
+	- A nit is a small point, such as style or naming, that doesn't block the merge.
+	- Report at most five per review.
+
+```
+
+Initiate the review stage after all tests pass and the feature branch is ready to merge into develop.
+1. Reset Context: Clear the active agent session.
+2. Trigger Review: Run the following prompt:
+Review this branch against develop with docs/REVIEW.md. Report only; skip style.
