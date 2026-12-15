@@ -45,6 +45,7 @@ $ARGUMENTS
      - **Affected Users / Workflows:** Who is impacted and where
      - **Desired Outcome:** What success looks like
      - **Known Constraints:** Technical, product, or scope boundaries
+	 - **Not in this change:** What should be excluded from this task
 
 3. **Interview & Clarify:**
    - Flag any ambiguities, missing acceptance criteria, edge cases, or assumptions that need confirmation.
@@ -82,12 +83,15 @@ Once finalized, commit `intent.md` to the repository.
 
 > **Proposed Model:** Opus
 
-### 1. Generate `spec.md`
+### 1. Generate or update `spec.md`
 
-Run the following prompt to generate the technical specification:
+This file is not expected to be in the repo before reorganizing it as a memory.
+If it is not present, create it once the repo is reorganized; if it is, update it at this step.
+Note that the `spec.md` file is a more general file than the `intent.md` and `plan.md` files, which are specific to every ticket.
 
-```text
-Read docs/work-items/${JIRA_TICKET_ID}/intent.md and inspect the relevant files in the codebase. Then write docs/spec.md containing:
+Recommended prompt to generate the technical specification:
+```markdown
+Read docs/work-items/${JIRA_TICKET_ID}/intent.md and inspect the relevant files in the codebase. Then write new or update the existing docs/spec.md containing:
 1. Functional Requirements (numbered, clear, and unambiguous)
 2. Technical Implementation Details (affected files, components, state/API changes, and existing patterns to follow)
 3. Edge Cases & Error Handling
@@ -99,7 +103,7 @@ Keep it concise, grounded in our actual repository, and flag any remaining techn
 
 ### 2. Review and Update Jira
 
-- Once `spec.md` is created and human-reviewed, commit it to the repository.
+- Once `spec.md` is created (updated) and human-reviewed, commit it to the repository.
 - Comment **Ready for human review** on the Jira ticket and move it to the next board column.
 - *(Optional)* Attach `intent.md` and `spec.md` to the Jira comments for better visibility across stakeholders.
 
@@ -126,9 +130,11 @@ Read docs/work-items/\${JIRA_TICKET_ID}/intent.md and docs/spec.md and write a p
 Don't write code yet.
 ```
 
+### 3. Implement code changes
+
 ## Test Phase
 
-TBD
+### 1. Run tests and formatting tools at this stage.
 
 ## Review Phase
 
