@@ -179,6 +179,11 @@ Review this branch against develop with docs/REVIEW.md. Report only; skip style.
 
 ## Conclusion
 
+The AI SDLC should be wrapped up with a self-improvement step. Assuming that a docs/IMPROVE.md file is present, we can prompt the agent like this:
+```
+Follow docs/IMPROVE.md for this change. Leave the commits to me.
+```
+
 After running through the stages of the AI SDLC, a **nice-to-have commit stack** before merging to develop would be the following:
 - Deploy: review fixes
 - Test: check command
