@@ -170,3 +170,12 @@ Initiate the review stage after all tests pass and the feature branch is ready t
 1. Reset Context: Clear the active agent session.
 2. Trigger Review: Run the following prompt:
 Review this branch against develop with docs/REVIEW.md. Report only; skip style.
+
+A **nice-to-have commit stack** before merging to develop would be the following:
+- Deploy: review fixes
+- Test: check command
+- Build: some descriptive message for the feature built or bug fixed
+- Build: plan.md
+- Design: accept solution
+- Design: spec.md
+- Plan: intent.md agreed
